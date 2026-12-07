@@ -1,0 +1,17 @@
+label,bug,color,item-count,item-key
+ant-black,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/ant.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/black.png?raw=true,3,ant-black
+bee-black,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/bee.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/black.png?raw=true,1,bee-black
+beetle-black,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/beetle.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/black.png?raw=true,2,beetle-black
+grasshopper-black,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/grasshopper.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/black.png?raw=true,3,grasshopper-black
+ladybug-black,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/ladybug.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/black.png?raw=true,1,ladybug-black
+mosquito-black,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/mosquito.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/black.png?raw=true,1,mosquito-black
+pillbug-black,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/pillbug.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/black.png?raw=true,1,pillbug-black
+spider-black,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/spider.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/black.png?raw=true,2,spider-black
+ant-white,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/ant.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/white.png?raw=true,0,ant-white
+bee-white,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/bee.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/white.png?raw=true,0,bee-white
+beetle-white,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/beetle.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/white.png?raw=true,0,beetle-white
+grasshopper-white,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/grasshopper.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/white.png?raw=true,0,grasshopper-white
+ladybug-white,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/ladybug.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/white.png?raw=true,0,ladybug-white
+mosquito-white,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/mosquito.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/white.png?raw=true,0,mosquito-white
+pillbug-white,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/pillbug.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/white.png?raw=true,0,pillbug-white
+spider-white,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/spider.png?raw=true,https://github.com/Braekpo1nt/PlayingCardsIOGames/blob/main/hive/tokens/white.png?raw=true,0,spider-white
